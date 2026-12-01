@@ -59,8 +59,9 @@
 
     <ul id="eventList"></ul>
 
+    <script src="config.js"></script>
     <script>
-        const API_URL = "http://localhost:8000/events/";
+        const API_URL = window.APP_CONFIG.API_BASE_URL.replace(/\/$/, "") + "/events/";
 
         async function loadEvents() {
             const eventList = document.getElementById("eventList");
